@@ -9,3 +9,9 @@ Vish is designed for both beginners and experienced Bash script writers who want
 - [Nodes](#nodes)
 - [Contribute](#contribute)
 - [FAQs](#faqs)
+
+## TO-DO:
+- *Settings window*
+- *Convert Bash to nodes*
+- *Wiki*
+- *Add translation*
