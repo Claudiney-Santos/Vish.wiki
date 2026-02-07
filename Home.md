@@ -11,8 +11,8 @@ Vish is designed for both beginners and experienced Bash script writers who want
 - [FAQs](#faqs)
 
 ## TO-DO
-- *Settings window*
+- *Settings window* OK
 - *Convert Bash to nodes*
 - *Wiki*
-- *Add translation*
-- *Make a tutorial*
+- *Add translation* OK
+- *Make a tutorial* DOING
