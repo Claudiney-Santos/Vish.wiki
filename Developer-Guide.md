@@ -6,14 +6,14 @@ Before running the application make sure PySide6 is installed. (`pip install pys
 
 ## Branching
 New features, bugfixes and translations should be developed on separate branches.
-Note: The repo uses "Squash and Merge" on Pull Requests, so the number ob commits on a development branch does not affect the resulting Commit on `master`. Feel free to change/revise committed implementations as much as you like.
+Note: The repo uses "Squash and Merge" on Pull Requests, so the number on commits on a development branch does not affect the resulting Commit on `master`. Feel free to change/revise committed implementations as much as you like.
 
 ## Translation
-All texts that are visible in the UI should be translated. If you add a new text element use the `Traduction.get_trad(key, value)` method to get the displayed text and add corresponding translation keys to the language specific json files in `assests/models/*.json` instead of hard coding the text string. 
-Please Note: While you are not required to translate all texts you've added into all languages please create a translation issue after your PR has been merged.
+All texts that are visible in the UI should be translated. If you add a new text element use the `Traduction.get_trad(key, value)` method to get the displayed text and add corresponding translation keys to the language specific json files in `assests/models/*.json` instead of hard coding the text string.                        
+Please Note: While you are not required to translate all texts you've added into all languages please add the key in `assets/models/en.json` and create a translation issue after your PR has been merged.             
 
 ## Creating a new Node
-A standard note consits of a node_type, category, label and description. To create a new node the folling points have to be kept in mind:
+A standard note consits of a `node_type`, `category`, `label` and `description`. To create a new node the folling points have to be kept in mind:
 1. The `node_type` and `label` must be the same in `@register_node()` and `super().__init__()`
 2. A node class must ultimatily be derivied from `BaseNode` (e.g. math operation inherits from `MathNode` which inherits from `BaseNode`)
 3. Each type of node should have a distinct color (exeception: same functionalliy but diffent Port Types (e.g. equals))
