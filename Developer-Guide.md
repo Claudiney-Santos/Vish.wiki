@@ -13,7 +13,7 @@ All texts that are visible in the UI should be translated. If you add a new text
 Please Note: While you are not required to translate all texts you've added into all languages please add the key in `assets/models/en.json` and create a translation issue after your PR has been merged.             
 
 ## Creating a new Node
-A standard note consits of a `node_type`, `category`, `label` and `description`. To create a new node the folling points have to be kept in mind:
+A standard node consits of a `node_type`, `category`, `label` and `description`. To create a new node the folling points have to be kept in mind:
 1. The `node_type` and `label` must be the same in `@register_node()` and `super().__init__()`
 2. A node class must ultimatily be derivied from `BaseNode` (e.g. math operation inherits from `MathNode` which inherits from `BaseNode`)
 3. Each type of node should have a distinct color (exeception: same functionalliy but diffent Port Types (e.g. equals))
