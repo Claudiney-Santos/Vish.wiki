@@ -25,7 +25,7 @@ Each side describes the number and type of pins using the following identifiers:
 | n |	any number possible | 
 | m |	minimum required number |
 | x |	maximum allowed number |
-| a |	Array |
+| A |   any types| 
 
 ### Examples
 
