@@ -38,5 +38,5 @@ This notation is used for <ins>**documentation and design discussions only**</in
 It reflects the internal type system and ensures consistency across the project.
 
 ## Futher Links
-- [[How to Contribute|01%E2%80%90Contributing]]
-- [[Developer Guide|02-Developer Guide]]
+- [[How to Contribute|Contributing]]
+- [[Developer Guide|Developer Guide]]
