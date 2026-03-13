@@ -1,4 +1,4 @@
-### Vish Wiki
+# Vish Wiki
 
 - [Home](Home)
 - [Contributing](Contributing)
