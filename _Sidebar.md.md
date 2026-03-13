@@ -1,6 +1,13 @@
-# Vish Wiki
+### Vish Wiki
 
+**Getting Started**
 - [Home](Home)
-- [Contributing](Contributing)
+
+**Contributing**
+- [How to Contribute](Contributing)
+
+**Development**
 - [Developer Guide](Developer-Guide)
+
+**Project Policies**
 - [AI Policy](AI-Policy)
